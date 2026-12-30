@@ -19,7 +19,7 @@
 1. Завантажте проєкт і перейдіть у його папку:
 
    ```
-   git clone <адреса репозиторію>
+   git clone https://github.com/wmrrrr/sporthub.git
    cd sporthub
    ```
 
